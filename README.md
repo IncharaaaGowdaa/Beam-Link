@@ -19,25 +19,25 @@ This project enables automated monitoring of track health and beam prediction us
 
 ## 📁 Folder Structure
 BeamLink Project/
- app.py # Flask app entry point
- model.pkl # Trained ML model
- rail.h5 # Deep learning model (not uploaded due to size)
- scaler.pkl # Scaler for preprocessing
+ - app.py # Flask app entry point
+ - model.pkl # Trained ML model
+ - rail.h5 # Deep learning model (not uploaded due to size)
+ - scaler.pkl # Scaler for preprocessing
 
  /templates # HTML templates
- index.html
- result.html
+ - index.html
+ - result.html
 
 /static # CSS, JS, and frontend images
- style.css
- assets/
+- style.css
+- assets/
 
  /Datasets # Image dataset for training and testing
- train/
- test/
- beam_prediction.ipynb # Model training notebook
- track_defect_detection.ipynb
- train_routes.xlsx # Dataset file
+ - train/
+ - test/
+ - beam_prediction.ipynb # Model training notebook
+ - track_defect_detection.ipynb
+ - train_routes.xlsx # Dataset file
 
 ## 🧾 Features
 - 🧩 Flask-based interactive interface  
