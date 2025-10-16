@@ -1,4 +1,4 @@
-# BeamLink – Deep Learning based Integrated Beam Alignment and Track Defect Detection for High-Speed Railway Networks
+#  BeamLink – Deep Learning based Integrated Beam Alignment and Track Defect Detection for High-Speed Railway Networks
 
 BeamLink is a Flask-powered web application capable of real-time beam alignment prediction and railway track defect detection for high-speed rail networks, leveraging deep learning architectures for beam reliability prediction and Computer Vision and ML Algorithms including CNNs and YOLO.
 
@@ -6,7 +6,7 @@ BeamLink is a Flask-powered web application capable of real-time beam alignment 
 This project enables automated monitoring of track health and beam prediction using computer vision and predictive modeling, aiming to enhance the safety and operational efficiency of high-speed railway systems.
 
 
-## Tech Stack
+## 🧠 Tech Stack
 
 | Category | Technologies Used |
 |-----------|------------------|
@@ -24,20 +24,20 @@ BeamLink Project/
  - rail.h5 # Deep learning model (not uploaded due to size)
  - scaler.pkl # Scaler for preprocessing
 
- /templates # HTML templates
+ templates (HTML templates)
  - index.html
  - result.html
 
-/static # CSS, JS, and frontend images
+/static (CSS, JS, and frontend images)
 - style.css
-- assets/
+- assets
 
- /Datasets # Image dataset for training and testing
- - train/
- - test/
- - beam_prediction.ipynb # Model training notebook
+ /Datasets (Image dataset for training and testing)
+ - train
+ - test
+ - beam_prediction.ipynb (Model training notebook)
  - track_defect_detection.ipynb
- - train_routes.xlsx # Dataset file
+ - train_routes.xlsx (Dataset file)
 
 ## 🧾 Features
 - 🧩 Flask-based interactive interface  
@@ -49,7 +49,7 @@ BeamLink Project/
 
 ## Download the Complete Project
 Due to GitHub’s 100 MB file limit, the full project including the trained model (`rail.h5`) and datasets is hosted on Google Drive.  
-**[Download Full Project (Google Drive) (https://drive.google.com/drive/folders/1qpf8nt9lWAq-5X9qHbXWREgEDx6aPlGr?usp=drive_link)**
+**Download Full Project (Google Drive) (https://drive.google.com/drive/folders/1qpf8nt9lWAq-5X9qHbXWREgEDx6aPlGr?usp=drive_link)**
 
 ## Future Enhancements
 - Integration with live camera feeds for real-time track inspection
